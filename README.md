@@ -1,7 +1,7 @@
 - 👋 Hi, I’m @bbqrob
 - 👀 I’m interested in new technolgies.
-- 🕸️ Where my website is: 👉 https://heine.xyz
-- 🐘 How to reach me: 👉 Mastodon: https://m.heine.xyz/@rob
+- 🕸️ Where my website is: 👉 https://zcore.org
+- 🐘 How to reach me: 👉 Mastodon: https://social.zcore.org/@rob
 - ⛰️ Where my code is: 👉 Codeberg: https://codeberg.org/bbqrob
 
 <!---
